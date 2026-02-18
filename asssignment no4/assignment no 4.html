@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  /* Locked by Senior Dev */
+  #dangerous-id {
+    color: blue;
+    font-size: 20px;
+  }
+
+  /* Heavier selector: ID + Class (110 specificity) */
+  #dangerous-id.make-it-red {
+    color: red;
+  }
+</style>
+</head>
+<body>
+
+  <button id="dangerous-id" class="make-it-red">
+    I am stuck being Blue! Make me Red!
+  </button>
+
+</body>
+</html>
